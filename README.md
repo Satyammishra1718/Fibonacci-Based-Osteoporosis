@@ -1,3 +1,6 @@
+# License
+This project is licensed under the MIT License.
+
 # Concentric Fibonacci Square Block Feature Engineering for Osteoporosis Screening
 This repository contains Jupyter Notebook (.ipynb) implementations for an interpretable machine learning pipeline that performs osteoporosis screening using knee X-ray images.
 The project proposes a Fibonacci-based concentric square region partitioning strategy combined with handcrafted feature extraction and classical machine learning models.
